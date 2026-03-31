@@ -1,0 +1,18 @@
+.product-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+}
+
+@media (max-width: 768px) {
+  .product-list-container {
+    padding: 20px 16px;
+  }
+}
